@@ -837,35 +837,77 @@
   "reviews": [],
   "seed": 2,
   "spiritual": {
-    "title": "When the mind is restless, walk to a quiet place",
-    "title_si": "සිත කලබල වූ විට, නිස්කලංක තැනකට පියනඟන්න",
-    "subtitle": "Spiritual journeys through Sri Lanka's sacred hills, for a calmer and more mindful life",
-    "subtitle_si": "සන්සුන්, සිහිබුද්ධියෙන් යුතු ජීවිතයකට පූජනීය කඳුකරය හරහා ආධ්‍යාත්මික චාරිකා",
-    "button": "Plan a pilgrimage",
-    "button_si": "වන්දනා ගමනක් සැලසුම් කරන්න",
-    "heroImage": "uploads/1798392469071.webp",
-    "helpTitle": "This journey helps you:",
-    "helpTitle_si": "මේ ගමනින් ඔබට:",
-    "help": [
+    "places": [
       {
-        "text": "Find quiet time to reflect",
-        "text_si": "තමා ගැන සිතන්න නිස්කලංක කාලයක් ලබන්න"
+        "id": "sri-pada",
+        "name": "Sri Pada",
+        "name_si": "ශ්‍රී පාදය",
+        "note": "A mountain pilgrimage. The main season runs from December to May.",
+        "note_si": "කඳු වන්දනාවක්. ප්‍රධාන වාරය දෙසැම්බර් සිට මැයි දක්වා.",
+        "image": "commons:Sri Pada.JPG",
+        "lat": 6.8096,
+        "lng": 80.4994,
+        "moment": "Sri Pada at dawn",
+        "moment_si": "අලුයම ශ්‍රී පාදය",
+        "description": "A 2,243 m peak with a sacred footprint, revered by Buddhists, Hindus, Muslims and Christians. Pilgrims climb through the night to reach the summit at sunrise.",
+        "description_si": "මීටර් 2,243ක් උස, පූජනීය පාද සටහනක් ඇති කන්දකි. බෞද්ධ, හින්දු, ඉස්ලාම් සහ ක්‍රිස්තියානි බැතිමතුන් එය ගරු කරයි. හිරු උදාවට මුදුනට යාමට රාත්‍රියේ කඳු නගිති."
       },
       {
-        "text": "Learn the stories and faith of each place",
-        "text_si": "සෑම තැනකම කතා සහ ශ්‍රද්ධාව හඳුනාගන්න"
-      },
-      {
-        "text": "Return home lighter and refreshed",
-        "text_si": "සැහැල්ලු, නැවුම් සිතින් ආපසු යන්න"
+        "id": "dalada-maligawa",
+        "name": "Temple of the Tooth",
+        "name_si": "ශ්‍රී දළදා මාළිගාව",
+        "note": "Kandy temple that holds the Sacred Tooth Relic of the Buddha.",
+        "note_si": "බුදුරදුන්ගේ දන්ත ධාතුව වැඩසිටින මහනුවර පූජනීය ස්ථානය.",
+        "image": "commons:Kandy Sri Lanka Temple of the tooth.jpg",
+        "lat": 7.2936,
+        "lng": 80.6413,
+        "moment": "Kandy at dusk",
+        "moment_si": "සැන්දෑවේ මහනුවර",
+        "description": "Sri Dalada Maligawa stands beside the old royal palace in Kandy and holds the Sacred Tooth Relic of the Buddha.",
+        "description_si": "මහනුවර පැරණි රජ මාළිගාව අසල පිහිටි ශ්‍රී දළදා මාළිගාවේ බුදුරදුන්ගේ දන්ත ධාතුව වැඩසිටී."
       }
     ],
-    "helpImage": "uploads/1798393492097.webp",
-    "aboutTitle": "About these journeys",
-    "aboutTitle_si": "මේ චාරිකා ගැන",
-    "about": "WAYU plans unhurried visits to temples, kovils and pilgrimage peaks around Walapane, Kandy and the hill country. Tell us your faith, your dates and how much walking you can manage, and we will suggest a route.",
-    "about_si": "වලපනේ, මහනුවර සහ කඳුරට අවට විහාර, කෝවිල් සහ වන්දනා කඳු වෙත හදිසි නොවී යන ගමන් WAYU සැලසුම් කරයි. ඔබේ ආගම, දින සහ ඇවිදිය හැකි ප්‍රමාණය කියන්න, අපි මාර්ගයක් යෝජනා කරන්නම්.",
-    "aboutImage": "uploads/1798393362088.webp",
-    "places": []
+    "ctaImage": "uploads/1798393362088.webp",
+    "heroTitle": "Find your stillness",
+    "heroTitle_si": "නිස්කලංක බව සොයා",
+    "heroSubtitle": "Sacred journeys through Sri Lanka's hills",
+    "heroSubtitle_si": "ලංකාවේ පූජනීය කඳුකර චාරිකා",
+    "film": "https://www.youtube.com/results?search_query=Sri+Lanka+sacred+places",
+    "stats": [
+      {
+        "value": "4",
+        "label": "Faiths at Sri Pada",
+        "label_si": "ශ්‍රී පාදයේ ආගම්"
+      },
+      {
+        "value": "2,243 m",
+        "label": "Summit",
+        "label_si": "කඳු මුදුන"
+      }
+    ],
+    "pillars": [
+      {
+        "title": "Devotion",
+        "title_si": "භක්තිය",
+        "text": "Living faith, real places.",
+        "text_si": "ජීවමාන ශ්‍රද්ධාව, සැබෑ තැන්."
+      },
+      {
+        "title": "Nature",
+        "title_si": "සොබාදහම",
+        "text": "Peaks, forests and still water.",
+        "text_si": "කඳු, වනාන්තර සහ නිසල ජලය."
+      },
+      {
+        "title": "Mindfulness",
+        "title_si": "සිහිය",
+        "text": "Quiet time and a slower pace.",
+        "text_si": "නිහඬ කාලයක්, සන්සුන් ගමනක්."
+      }
+    ],
+    "routesTitle": "Sacred routes",
+    "routesTitle_si": "පූජනීය මාවත්",
+    "ctaTitle": "Start your journey",
+    "ctaTitle_si": "ඔබේ ගමන අරඹන්න"
   }
 }
