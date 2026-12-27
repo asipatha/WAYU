@@ -7,13 +7,15 @@
     "name": "WAYU",
     "tagline": "Explore. Dream. Discover.",
     "about": "We bring you closer to the misty mountains, waterfalls and villages of Sri Lanka's hill country.",
-    "logo": "uploads/1798376018535.webp"
+    "logo": "uploads/1798376018535.webp",
+    "about_si": "ශ්‍රී ලංකාවේ කඳුකරයේ මීදුම් කඳු, දිය ඇලි සහ ගම්මාන වෙත අපි ඔබව සමීප කරනවා."
   },
   "contact": {
     "email": "info.wayu.lk@gmail.com",
     "phone": "0702812230",
-    "whatsapp": "0702812230",
-    "newsletterEndpoint": ""
+    "whatsapp": "+94702812230",
+    "newsletterEndpoint": "",
+    "bookingEndpoint": ""
   },
   "social": {
     "facebook": "",
@@ -27,86 +29,153 @@
     "line2": "Find Your Escape.",
     "text": "Breathtaking places, unforgettable experiences, crafted just for you.",
     "button": "Explore Now",
-    "image": "commons:Knuckles mountain range - Sri Lanka.jpg"
+    "image": "commons:Knuckles mountain range - Sri Lanka.jpg",
+    "eyebrow_si": "ශ්‍රී ලංකාව දකින්න",
+    "line1_si": "සොබාදහම සොයා යන්න.",
+    "line2_si": "ඔබේ නිවහල් තැන.",
+    "text_si": "ඔබ වෙනුවෙන්ම සකස් කළ, අමතක නොවන අත්දැකීම් සහ මනරම් තැන්.",
+    "button_si": "ගවේෂණය කරන්න"
   },
   "benefits": [
     {
       "title": "Handpicked Destinations",
-      "text": "Curated places you'll love."
+      "text": "Curated places you'll love.",
+      "title_si": "තෝරාගත් ස්ථාන",
+      "text_si": "ඔබ ආදරය කරන තැන්."
     },
     {
       "title": "Best Price Guarantee",
-      "text": "Get the best deals always."
+      "text": "Get the best deals always.",
+      "title_si": "හොඳම මිල සහතිකය",
+      "text_si": "හැමවිටම හොඳම දීමනා."
     },
     {
       "title": "Safe & Trusted Travel",
-      "text": "Your safety is our priority."
+      "text": "Your safety is our priority.",
+      "title_si": "ආරක්ෂිත සහ විශ්වාසවන්ත",
+      "text_si": "ඔබේ ආරක්ෂාව අපේ ප්‍රමුඛතාවය."
     },
     {
       "title": "24/7 Customer Support",
-      "text": "We're here for you anytime."
+      "text": "We're here for you anytime.",
+      "title_si": "පැය 24 සහාය",
+      "text_si": "ඕනෑම වේලාවක අපි ඉන්නවා."
     }
   ],
   "destinations": [
     {
       "id": "walapane",
       "name": "Walapane",
+      "name_si": "වලපනේ",
       "tagline": "Misty Hills & Villages",
+      "tagline_si": "මීදුම් කඳු සහ ගම්මාන",
       "image": "commons:WalapaneSrilanka-December2013-01.JPG",
       "price": "$49",
       "rating": "4.8",
       "categories": "Nature, Family, Culture",
-      "description": "A highland town in Nuwara Eliya District surrounded by green mountains, tea land and quiet villages."
+      "description": "A highland town in Nuwara Eliya District surrounded by green mountains, tea land and quiet villages.",
+      "description_si": "නුවරඑළිය දිස්ත්‍රික්කයේ, කොළ පාට කඳු, තේ වතු සහ නිස්කලංක ගම්මාන වලින් වටවූ කඳුකර නගරයක්.",
+      "howToGet": "By road from Kandy or Nuwara Eliya. Check bus times or arrange a vehicle before you travel.",
+      "howToGet_si": "මහනුවර හෝ නුවරඑළියේ සිට මාර්ගයෙන්. යන්න කලින් බස් වේලාවන් බලන්න හෝ වාහනයක් සූදානම් කරගන්න.",
+      "bestTime": "Dry, clear days are best. Weather changes quickly in the hills, so check the forecast.",
+      "bestTime_si": "වැසි නැති පැහැදිලි දවස් හොඳයි. කඳුකරයේ කාලගුණය ඉක්මනින් වෙනස් වන නිසා අනාවැකිය බලන්න.",
+      "lat": "7.0954",
+      "lng": "80.8617"
     },
     {
       "id": "kurundu-oya",
       "name": "Kurundu Oya Falls",
+      "name_si": "කුරුඳු ඔය ඇල්ල",
       "tagline": "Walapane's 189 m Cascade",
+      "tagline_si": "වලපනේ මීටර් 189 දිය ඇල්ල",
       "image": "commons:Kurrundie Falls - panoramio.jpg",
       "price": "$39",
       "rating": "4.7",
       "categories": "Adventure, Nature",
-      "description": "A tall two-tier waterfall in the Walapane area, reached on foot through tea country."
+      "description": "A tall two-tier waterfall in the Walapane area, reached on foot through tea country.",
+      "description_si": "වලපනේ ප්‍රදේශයේ, තේ වතු හරහා පයින් ගොස් ළඟා විය හැකි උස දෙපියවර දිය ඇල්ලක්.",
+      "howToGet": "Travel to the Walapane area by road, then walk through tea land. A local guide is recommended.",
+      "howToGet_si": "වලපනේ ප්‍රදේශයට වාහනයකින් ගොස් තේ වතු හරහා පයින් යන්න. ගමේ මාර්ගෝපදේශකයෙක් සමග යාම හොඳයි.",
+      "bestTime": "Dry, clear days are best. Weather changes quickly in the hills, so check the forecast.",
+      "bestTime_si": "වැසි නැති පැහැදිලි දවස් හොඳයි. කඳුකරයේ කාලගුණය ඉක්මනින් වෙනස් වන නිසා අනාවැකිය බලන්න.",
+      "lat": "7.0786",
+      "lng": "80.85"
     },
     {
       "id": "nuwara-eliya",
       "name": "Nuwara Eliya",
+      "name_si": "නුවරඑළිය",
       "tagline": "Cool Tea Country",
+      "tagline_si": "සිසිල් තේ රට",
       "image": "commons:Tea Estate Nuwara Eliya.jpg",
       "price": "$59",
       "rating": "4.9",
       "categories": "Honeymoon, Family, Culture",
-      "description": "Tea estates, cool mornings and hill-country charm."
+      "description": "Tea estates, cool mornings and hill-country charm.",
+      "description_si": "තේ වතු, සිසිල් උදෑසන සහ කඳුකර චමත්කාරය.",
+      "howToGet": "By road from Kandy, or by train to Nanu Oya and then a short road trip.",
+      "howToGet_si": "මහනුවර සිට මාර්ගයෙන්, හෝ නානුඔයට දුම්රියෙන් ගොස් එතැන් සිට වාහනයකින්.",
+      "bestTime": "Dry, clear days are best. Weather changes quickly in the hills, so check the forecast.",
+      "bestTime_si": "වැසි නැති පැහැදිලි දවස් හොඳයි. කඳුකරයේ කාලගුණය ඉක්මනින් වෙනස් වන නිසා අනාවැකිය බලන්න.",
+      "lat": "6.9497",
+      "lng": "80.7891"
     },
     {
       "id": "knuckles",
       "name": "Knuckles Range",
+      "name_si": "නකල්ස් කඳුවැටිය",
       "tagline": "Forest Trails & Camping",
+      "tagline_si": "වනාන්තර මංපෙත් සහ කඳවුරු",
       "image": "commons:Waterfall Knuckles Mountain Range.jpg",
       "price": "$69",
       "rating": "4.6",
       "categories": "Adventure, Camping, Nature",
-      "description": "Part of the Central Highlands World Heritage Site, with forest trails, waterfalls and villages."
+      "description": "Part of the Central Highlands World Heritage Site, with forest trails, waterfalls and villages.",
+      "description_si": "මධ්‍යම කඳුකරයේ ලෝක උරුමයේ කොටසක් වන වනාන්තර මංපෙත්, දිය ඇලි සහ ගම්මාන.",
+      "howToGet": "Usually reached by road from Kandy or Matale. Check entry and camping permit rules first.",
+      "howToGet_si": "සාමාන්‍යයෙන් මහනුවර හෝ මාතලේ සිට මාර්ගයෙන්. ඇතුළුවීම් සහ කඳවුරු අවසර නීති කලින් බලන්න.",
+      "bestTime": "Dry, clear days are best. Weather changes quickly in the hills, so check the forecast.",
+      "bestTime_si": "වැසි නැති පැහැදිලි දවස් හොඳයි. කඳුකරයේ කාලගුණය ඉක්මනින් වෙනස් වන නිසා අනාවැකිය බලන්න.",
+      "lat": "7.4003",
+      "lng": "80.81"
     },
     {
       "id": "horton",
       "name": "Horton Plains",
+      "name_si": "හෝර්ටන් තැන්න",
       "tagline": "World's End Views",
+      "tagline_si": "ලෝකාන්තයේ දසුන්",
       "image": "commons:SL Horton Plains NP asv2020-01 img15.jpg",
       "price": "$65",
       "rating": "4.8",
       "categories": "Adventure, Nature, Honeymoon",
-      "description": "A high plateau national park known for the World's End escarpment and Baker's Falls."
+      "description": "A high plateau national park known for the World's End escarpment and Baker's Falls.",
+      "description_si": "ලෝකාන්තය සහ බේකර්ස් ඇල්ලට ප්‍රසිද්ධ උස් සානු ජාතික උද්‍යානයක්.",
+      "howToGet": "By road from Nuwara Eliya, or from Ohiya station. Go early for clearer views.",
+      "howToGet_si": "නුවරඑළියේ සිට හෝ ඔහිය දුම්රිය ස්ථානයේ සිට. පැහැදිලි දසුන් සඳහා උදෑසනම යන්න.",
+      "bestTime": "Dry, clear days are best. Weather changes quickly in the hills, so check the forecast.",
+      "bestTime_si": "වැසි නැති පැහැදිලි දවස් හොඳයි. කඳුකරයේ කාලගුණය ඉක්මනින් වෙනස් වන නිසා අනාවැකිය බලන්න.",
+      "lat": "6.8022",
+      "lng": "80.8067"
     },
     {
       "id": "kandy",
       "name": "Kandy",
+      "name_si": "මහනුවර",
       "tagline": "Timeless Culture",
+      "tagline_si": "කාලාතීත සංස්කෘතිය",
       "image": "commons:SL Kandy asv2020-01 img34 Sacred Tooth Temple.jpg",
       "price": "$45",
       "rating": "4.8",
       "categories": "Culture, Family",
-      "description": "The hill capital, home of the Sacred Temple of the Tooth Relic."
+      "description": "The hill capital, home of the Sacred Temple of the Tooth Relic.",
+      "description_si": "ශ්‍රී දළදා මාළිගාව පිහිටි කඳුරට අගනගරය.",
+      "howToGet": "Reached by train or road from Colombo.",
+      "howToGet_si": "කොළඹ සිට දුම්රියෙන් හෝ මාර්ගයෙන්.",
+      "bestTime": "Dry, clear days are best. Weather changes quickly in the hills, so check the forecast.",
+      "bestTime_si": "වැසි නැති පැහැදිලි දවස් හොඳයි. කඳුකරයේ කාලගුණය ඉක්මනින් වෙනස් වන නිසා අනාවැකිය බලන්න.",
+      "lat": "7.2936",
+      "lng": "80.6413"
     }
   ],
   "stories": {
@@ -119,15 +188,25 @@
         "title": "Waterfall Days in the Central Hills",
         "readTime": "3 min read",
         "image": "commons:Ramboda water falls.jpg",
-        "body": "Start early, when the light is soft and the roads are quiet.\nRamboda Falls can be seen on the Kandy to Nuwara Eliya road. Kurundu Oya, near Walapane, needs a walk through tea land.\nRocks near falls are slippery and water can rise quickly after rain, so stay on marked paths and go with a local guide."
+        "body": "Start early, when the light is soft and the roads are quiet.\nRamboda Falls can be seen on the Kandy to Nuwara Eliya road. Kurundu Oya, near Walapane, needs a walk through tea land.\nRocks near falls are slippery and water can rise quickly after rain, so stay on marked paths and go with a local guide.",
+        "title_si": "මධ්‍යම කඳුකරයේ දිය ඇලි දවසක්",
+        "readTime_si": "මිනිත්තු 3",
+        "body_si": "එළිය මෘදු, පාරවල් නිස්කලංක උදෑසනම පිටත් වන්න.\nරම්බොඩ ඇල්ල මහනුවර - නුවරඑළිය පාරේ සිට බලන්න පුළුවන්. වලපනේ අසල කුරුඳු ඔයට තේ වතු හරහා ඇවිදින්න ඕන.\nදිය ඇලි අසල ගල් ලිස්සන සුළුයි, වැස්සෙන් පසු වතුර ඉක්මනින් වැඩිවෙනවා. සලකුණු කළ මාර්ගයේම ගමේ මාර්ගෝපදේශකයෙක් සමග යන්න."
       },
       {
         "title": "Camping Essentials for the Hills",
         "readTime": "3 min read",
         "image": "commons:Knuckles Range.JPG",
-        "body": "Nights in the highlands are chilly: pack a warm layer, a rain shell and a dry sleeping bag.\nCarry a torch, drinking water, leech protection and a small first aid kit.\nCheck permit rules with the relevant authority before camping in protected forest, and take all rubbish home."
+        "body": "Nights in the highlands are chilly: pack a warm layer, a rain shell and a dry sleeping bag.\nCarry a torch, drinking water, leech protection and a small first aid kit.\nCheck permit rules with the relevant authority before camping in protected forest, and take all rubbish home.",
+        "title_si": "කඳුකර කඳවුරකට අවශ්‍ය දේ",
+        "readTime_si": "මිනිත්තු 3",
+        "body_si": "කඳුකරයේ රාත්‍රී සීතලයි: උණුසුම් ඇඳුමක්, වැහි කබායක් සහ වියළි නිදන මල්ලක් ගන්න.\nටෝච් එකක්, පානීය ජලය, කූඩැල්ලන්ගෙන් ආරක්ෂාව සහ ප්‍රථමාධාර කට්ටලයක් ගෙනයන්න.\nරක්ෂිත වනාන්තරයක කඳවුරු ලෑමට පෙර අවසර නීති බලන්න, කසළ ආපසු ගෙනෙන්න."
       }
-    ]
+    ],
+    "eyebrow_si": "අදහස් ඕනද?",
+    "title_si": "සංචාරක කතා සහ මාර්ගෝපදේශ",
+    "text_si": "කඳුරටෙන් සංචාරක උපදෙස්, ස්ථාන විස්තර සහ කතා.",
+    "button_si": "කතා කියවන්න"
   },
   "promo": {
     "eyebrow": "SPECIAL OFFER",
@@ -139,34 +218,89 @@
     "packages": [
       {
         "name": "Walapane Village Weekend",
-        "details": "2 days: village walk, tea country and viewpoints."
+        "details": "2 days: village walk, tea country and viewpoints.",
+        "name_si": "වලපනේ ගම්මාන සති අන්තය",
+        "details_si": "දින 2: ගමේ ඇවිදීම, තේ වතු සහ නැරඹුම් ස්ථාන."
       },
       {
         "name": "Waterfall Trail",
-        "details": "1 day: Kurundu Oya and Ramboda Falls."
+        "details": "1 day: Kurundu Oya and Ramboda Falls.",
+        "name_si": "දිය ඇලි චාරිකාව",
+        "details_si": "දින 1: කුරුඳු ඔය සහ රම්බොඩ ඇලි."
       },
       {
         "name": "Knuckles Camping Escape",
-        "details": "2 days: guided forest hike and overnight camp."
+        "details": "2 days: guided forest hike and overnight camp.",
+        "name_si": "නකල්ස් කඳවුරු ගමන",
+        "details_si": "දින 2: මාර්ගෝපදේශක සහිත වන චාරිකාව සහ රාත්‍රී කඳවුර."
       }
-    ]
+    ],
+    "eyebrow_si": "විශේෂ දීමනා",
+    "line1_si": "ඔබේ ඊළඟ ගමන",
+    "line2_si": "මෙතැනින් අරඹන්න",
+    "text_si": "ඔබට ගැළපෙන පැකේජ. නම්‍යශීලී වෙන්කිරීම්.\nජීවිත කාලයටම මතකයන්.",
+    "button_si": "පැකේජ බලන්න"
   },
   "stats": [
     {
       "value": "189m",
-      "label": "Kurundu Oya Falls"
+      "label": "Kurundu Oya Falls",
+      "label_si": "කුරුඳු ඔය ඇල්ල"
     },
     {
       "value": "6",
-      "label": "Destinations"
+      "label": "Destinations",
+      "label_si": "ස්ථාන"
     },
     {
       "value": "2,000m+",
-      "label": "Highland Trails"
+      "label": "Highland Trails",
+      "label_si": "කඳුකර මංපෙත්"
     },
     {
       "value": "24/7",
-      "label": "Support"
+      "label": "Support",
+      "label_si": "සහාය"
     }
-  ]
+  ],
+  "gallery": [
+    {
+      "image": "commons:WalapaneSrilanka-December2013-01.JPG",
+      "caption": "Walapane",
+      "caption_si": "වලපනේ",
+      "video": ""
+    },
+    {
+      "image": "commons:Kurrundie Falls - panoramio.jpg",
+      "caption": "Kurundu Oya Falls",
+      "caption_si": "කුරුඳු ඔය ඇල්ල",
+      "video": ""
+    },
+    {
+      "image": "commons:Tea Estate Nuwara Eliya.jpg",
+      "caption": "Nuwara Eliya",
+      "caption_si": "නුවරඑළිය",
+      "video": ""
+    },
+    {
+      "image": "commons:Waterfall Knuckles Mountain Range.jpg",
+      "caption": "Knuckles Range",
+      "caption_si": "නකල්ස් කඳුවැටිය",
+      "video": ""
+    },
+    {
+      "image": "commons:SL Horton Plains NP asv2020-01 img15.jpg",
+      "caption": "Horton Plains",
+      "caption_si": "හෝර්ටන් තැන්න",
+      "video": ""
+    },
+    {
+      "image": "commons:SL Kandy asv2020-01 img34 Sacred Tooth Temple.jpg",
+      "caption": "Kandy",
+      "caption_si": "මහනුවර",
+      "video": ""
+    }
+  ],
+  "stays": [],
+  "reviews": []
 }
