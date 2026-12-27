@@ -848,10 +848,6 @@
     "helpTitle_si": "මේ ගමනින් ඔබට:",
     "help": [
       {
-        "text": "Step away from worry and stress",
-        "text_si": "කරදර හා මානසික පීඩනයෙන් මිදෙන්න"
-      },
-      {
         "text": "Find quiet time to reflect",
         "text_si": "තමා ගැන සිතන්න නිස්කලංක කාලයක් ලබන්න"
       },
@@ -870,67 +866,6 @@
     "about": "WAYU plans unhurried visits to temples, kovils and pilgrimage peaks around Walapane, Kandy and the hill country. Tell us your faith, your dates and how much walking you can manage, and we will suggest a route.",
     "about_si": "වලපනේ, මහනුවර සහ කඳුරට අවට විහාර, කෝවිල් සහ වන්දනා කඳු වෙත හදිසි නොවී යන ගමන් WAYU සැලසුම් කරයි. ඔබේ ආගම, දින සහ ඇවිදිය හැකි ප්‍රමාණය කියන්න, අපි මාර්ගයක් යෝජනා කරන්නම්.",
     "aboutImage": "commons:Sri Pada (Adam's peak) view. Sri Lanka.jpg",
-    "places": [
-      {
-        "id": "sri-pada",
-        "name": "Sri Pada",
-        "name_si": "ශ්‍රී පාදය",
-        "note": "A mountain pilgrimage. The main season runs from December to May.",
-        "note_si": "කඳු වන්දනාවක්. ප්‍රධාන වාරය දෙසැම්බර් සිට මැයි දක්වා.",
-        "image": "commons:Sri Pada.JPG",
-        "lat": 6.8096,
-        "lng": 80.4994
-      },
-      {
-        "id": "dalada-maligawa",
-        "name": "Temple of the Tooth",
-        "name_si": "ශ්‍රී දළදා මාළිගාව",
-        "note": "Kandy temple that holds the Sacred Tooth Relic of the Buddha.",
-        "note_si": "බුදුරදුන්ගේ දන්ත ධාතුව වැඩසිටින මහනුවර පූජනීය ස්ථානය.",
-        "image": "commons:Kandy Sri Lanka Temple of the tooth.jpg",
-        "lat": 7.2936,
-        "lng": 80.6413
-      },
-      {
-        "id": "mahiyanganaya",
-        "name": "Mahiyangana Stupa",
-        "name_si": "මහියංගන මහා සෑය",
-        "note": "Honoured as the first stupa of Sri Lanka.",
-        "note_si": "ලංකාවේ පළමු ස්තූපය ලෙස සැලකේ.",
-        "image": "commons:Mahiyangana Pagoda.jpg",
-        "lat": 7.3219,
-        "lng": 80.9903
-      },
-      {
-        "id": "kotmale-seya",
-        "name": "Kotmale Maha Seya",
-        "name_si": "කොත්මලේ මහා සෑය",
-        "note": "A large stupa above the Kotmale reservoir.",
-        "note_si": "කොත්මලේ ජලාශයට ඉහළින් පිහිටි මහා ස්තූපයකි.",
-        "image": "commons:Kotmale Maha Seya.jpg",
-        "lat": 7.0636,
-        "lng": 80.5975
-      },
-      {
-        "id": "seetha-kovil",
-        "name": "Seetha Amman Kovil",
-        "name_si": "සීතා අම්මන් කෝවිල",
-        "note": "A hill country kovil linked to the Ramayana story of Sita.",
-        "note_si": "රාමායණයේ සීතා කතාවට සම්බන්ධ කඳුරටේ කෝවිලකි.",
-        "image": "commons:Seetha Amman Temple Seetha Eliya.jpg",
-        "lat": 6.9336,
-        "lng": 80.8102
-      },
-      {
-        "id": "aluvihare",
-        "name": "Aluvihare Rock Temple",
-        "name_si": "අලුවිහාරය",
-        "note": "Cave temple where the Pali Canon was first written on palm leaves.",
-        "note_si": "ත්‍රිපිටකය මුලින්ම පුස්කොළ පොත්වල ලියූ ලෙන් විහාරයයි.",
-        "image": "commons:Aluvihare Cave Temple-Sri Lanka en 2015.jpg",
-        "lat": 7.4972,
-        "lng": 80.6219
-      }
-    ]
+    "places": []
   }
 }
