@@ -1,0 +1,171 @@
+{
+  "seo": {
+    "title": "WAYU | Walapane & Central Province Travel, Sri Lanka",
+    "description": "Discover Walapane and Sri Lanka's Central Province with WAYU: waterfalls, tea country, mountain villages, hiking and camping."
+  },
+  "brand": {
+    "name": "WAYU",
+    "tagline": "Explore. Dream. Discover.",
+    "about": "We bring you closer to the misty mountains, waterfalls and villages of Sri Lanka's hill country."
+  },
+  "contact": {
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "newsletterEndpoint": ""
+  },
+  "social": {
+    "facebook": "",
+    "instagram": "",
+    "twitter": "",
+    "youtube": ""
+  },
+  "hero": {
+    "eyebrow": "EXPLORE SRI LANKA",
+    "line1": "Discover Nature.",
+    "line2": "Find Your Escape.",
+    "text": "Breathtaking places, unforgettable experiences, crafted just for you.",
+    "button": "Explore Now",
+    "image": "commons:Knuckles mountain range - Sri Lanka.jpg"
+  },
+  "benefits": [
+    {
+      "title": "Handpicked Destinations",
+      "text": "Curated places you'll love."
+    },
+    {
+      "title": "Best Price Guarantee",
+      "text": "Get the best deals always."
+    },
+    {
+      "title": "Safe & Trusted Travel",
+      "text": "Your safety is our priority."
+    },
+    {
+      "title": "24/7 Customer Support",
+      "text": "We're here for you anytime."
+    }
+  ],
+  "destinations": [
+    {
+      "id": "walapane",
+      "name": "Walapane",
+      "tagline": "Misty Hills & Villages",
+      "image": "commons:WalapaneSrilanka-December2013-01.JPG",
+      "price": "$49",
+      "rating": "4.8",
+      "categories": "Nature, Family, Culture",
+      "description": "A highland town in Nuwara Eliya District surrounded by green mountains, tea land and quiet villages."
+    },
+    {
+      "id": "kurundu-oya",
+      "name": "Kurundu Oya Falls",
+      "tagline": "Walapane's 189 m Cascade",
+      "image": "commons:Kurrundie Falls - panoramio.jpg",
+      "price": "$39",
+      "rating": "4.7",
+      "categories": "Adventure, Nature",
+      "description": "A tall two-tier waterfall in the Walapane area, reached on foot through tea country."
+    },
+    {
+      "id": "nuwara-eliya",
+      "name": "Nuwara Eliya",
+      "tagline": "Cool Tea Country",
+      "image": "commons:Tea Estate Nuwara Eliya.jpg",
+      "price": "$59",
+      "rating": "4.9",
+      "categories": "Honeymoon, Family, Culture",
+      "description": "Tea estates, cool mornings and hill-country charm."
+    },
+    {
+      "id": "knuckles",
+      "name": "Knuckles Range",
+      "tagline": "Forest Trails & Camping",
+      "image": "commons:Waterfall Knuckles Mountain Range.jpg",
+      "price": "$69",
+      "rating": "4.6",
+      "categories": "Adventure, Camping, Nature",
+      "description": "Part of the Central Highlands World Heritage Site, with forest trails, waterfalls and villages."
+    },
+    {
+      "id": "horton",
+      "name": "Horton Plains",
+      "tagline": "World's End Views",
+      "image": "commons:SL Horton Plains NP asv2020-01 img15.jpg",
+      "price": "$65",
+      "rating": "4.8",
+      "categories": "Adventure, Nature, Honeymoon",
+      "description": "A high plateau national park known for the World's End escarpment and Baker's Falls."
+    },
+    {
+      "id": "kandy",
+      "name": "Kandy",
+      "tagline": "Timeless Culture",
+      "image": "commons:SL Kandy asv2020-01 img34 Sacred Tooth Temple.jpg",
+      "price": "$45",
+      "rating": "4.8",
+      "categories": "Culture, Family",
+      "description": "The hill capital, home of the Sacred Temple of the Tooth Relic."
+    }
+  ],
+  "stories": {
+    "eyebrow": "Need Inspiration?",
+    "title": "Travel Stories & Guides",
+    "text": "Get travel tips, destination guides, and inspiring stories from around the hill country.",
+    "button": "Read Travel Stories",
+    "items": [
+      {
+        "title": "Waterfall Days in the Central Hills",
+        "readTime": "3 min read",
+        "image": "commons:Ramboda water falls.jpg",
+        "body": "Start early, when the light is soft and the roads are quiet.\nRamboda Falls can be seen on the Kandy to Nuwara Eliya road. Kurundu Oya, near Walapane, needs a walk through tea land.\nRocks near falls are slippery and water can rise quickly after rain, so stay on marked paths and go with a local guide."
+      },
+      {
+        "title": "Camping Essentials for the Hills",
+        "readTime": "3 min read",
+        "image": "commons:Knuckles Range.JPG",
+        "body": "Nights in the highlands are chilly: pack a warm layer, a rain shell and a dry sleeping bag.\nCarry a torch, drinking water, leech protection and a small first aid kit.\nCheck permit rules with the relevant authority before camping in protected forest, and take all rubbish home."
+      }
+    ]
+  },
+  "promo": {
+    "eyebrow": "SPECIAL OFFER",
+    "line1": "Your Next Adventure",
+    "line2": "Starts Here",
+    "text": "Tailored packages. Flexible bookings.\nMemories that last a lifetime.",
+    "button": "Discover Packages",
+    "image": "commons:Hortain plains ,Sri Lanka.jpg",
+    "packages": [
+      {
+        "name": "Walapane Village Weekend",
+        "details": "2 days: village walk, tea country and viewpoints."
+      },
+      {
+        "name": "Waterfall Trail",
+        "details": "1 day: Kurundu Oya and Ramboda Falls."
+      },
+      {
+        "name": "Knuckles Camping Escape",
+        "details": "2 days: guided forest hike and overnight camp."
+      }
+    ]
+  },
+  "stats": [
+    {
+      "value": "189m",
+      "label": "Kurundu Oya Falls"
+    },
+    {
+      "value": "6",
+      "label": "Destinations"
+    },
+    {
+      "value": "2,000m+",
+      "label": "Highland Trails"
+    },
+    {
+      "value": "24/7",
+      "label": "Support"
+    }
+  ]
+}
