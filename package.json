@@ -1,8 +1,0 @@
-{
-  "name": "wayu-travel",
-  "private": true,
-  "type": "module",
-  "scripts": { "build": "node build.mjs", "preview": "npm run build && npx --yes serve dist" },
-  "dependencies": { "react": "19.2.8", "react-dom": "19.2.8", "react-icons": "5.7.0" },
-  "devDependencies": { "esbuild": "0.28.2", "tailwindcss": "4.3.3" }
-}
