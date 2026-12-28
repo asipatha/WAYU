@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://asipatha.github.io/WAYU/</loc></url>
+<url><loc>https://asipatha.github.io/WAYU/?page=adventure</loc></url>
+<url><loc>https://asipatha.github.io/WAYU/?page=wellness</loc></url>
+<url><loc>https://asipatha.github.io/WAYU/?page=about</loc></url>
+<url><loc>https://asipatha.github.io/WAYU/?page=equipment</loc></url>
 <url><loc>https://asipatha.github.io/WAYU/?page=destinations</loc></url>
 <url><loc>https://asipatha.github.io/WAYU/?page=plan</loc></url>
 <url><loc>https://asipatha.github.io/WAYU/?page=blog</loc></url>
