@@ -30,13 +30,13 @@
     "line2_si": "ශ්‍රී ලංකාව",
     "script": "One Journey at a Time.",
     "script_si": "වරකට එක් ගමනක්.",
-    "text": "Discover breathtaking destinations, unforgettable adventures and authentic experiences across Sri Lanka with WAYU.",
-    "text_si": "WAYU සමග ශ්‍රී ලංකාව පුරා මනරම් ස්ථාන, අමතක නොවන වික්‍රම සහ සැබෑ අත්දැකීම් සොයාගන්න.",
+    "text": "Discover Walapane and the central highlands: hiking, camping, wellness and local experiences with WAYU.",
+    "text_si": "වලපනේ සහ මධ්‍යම කඳුකරය: කඳු නැගීම, කඳවුරු, සුවතාව සහ ප්‍රාදේශීය අත්දැකීම් WAYU සමග.",
     "button": "Explore Destinations",
     "button_si": "ස්ථාන බලන්න",
     "button2": "Watch Video",
     "button2_si": "වීඩියෝව බලන්න",
-    "image": "commons:Ella travel the hill country 45.jpg",
+    "image": "uploads/1798451812693.webp",
     "video": "https://www.youtube.com/channel/UC9vb3hCMKYDvlQb8ndhFqew"
   },
   "destinations": [
@@ -1077,65 +1077,65 @@
   ],
   "events": [
     {
-      "id": "sample-village",
-      "name": "Village Weekend",
-      "name_si": "ගම්මාන සති අන්තය",
-      "location": "Walapane",
-      "location_si": "වලපනේ",
+      "id": "wayu-hikes",
+      "name": "WAYU Hikes",
+      "name_si": "WAYU කඳු නැගීම්",
+      "location": "Walapane & surroundings",
+      "location_si": "වලපනේ සහ අවට",
       "date": "",
-      "duration": "2 days",
-      "duration_si": "දින 2",
+      "duration": "",
+      "duration_si": "",
       "price": "",
       "seats": "",
-      "description": "Sample programme: village walk, tea country and viewpoints.",
-      "description_si": "නිදර්ශන වැඩසටහනක්: ගමේ ඇවිදීම, තේ වතු සහ නැරඹුම් ස්ථාන.",
-      "image": "commons:WalapaneSrilanka-December2013-01.JPG",
-      "status": "Sample"
+      "description": "Small group hikes. Dates and prices will be announced.",
+      "description_si": "කුඩා කණ්ඩායම් කඳු නැගීම්. දින සහ මිල ඉදිරියේදී.",
+      "image": "commons:Hortain plains ,Sri Lanka.jpg",
+      "status": "Coming soon"
     },
     {
-      "id": "sample-falls",
-      "name": "Waterfall Trail",
-      "name_si": "දිය ඇලි චාරිකාව",
-      "location": "Walapane & Ramboda",
-      "location_si": "වලපනේ සහ රම්බොඩ",
+      "id": "wayu-camps",
+      "name": "WAYU Camps",
+      "name_si": "WAYU කඳවුරු",
+      "location": "Central Highlands",
+      "location_si": "මධ්‍යම කඳුකරය",
       "date": "",
-      "duration": "1 day",
-      "duration_si": "දින 1",
+      "duration": "",
+      "duration_si": "",
       "price": "",
       "seats": "",
-      "description": "Sample programme: Kurundu Oya and Ramboda Falls.",
-      "description_si": "නිදර්ශන වැඩසටහනක්: කුරුඳු ඔය සහ රම්බොඩ ඇල්ල.",
-      "image": "commons:Kurrundie Falls - panoramio.jpg",
-      "status": "Sample"
+      "description": "Camping nights with a local team. Dates and prices will be announced.",
+      "description_si": "ප්‍රාදේශීය කණ්ඩායමක් සමග කඳවුරු රාත්‍රි. දින සහ මිල ඉදිරියේදී.",
+      "image": "commons:Knuckles mountain range - Sri Lanka.jpg",
+      "status": "Coming soon"
     },
     {
-      "id": "sample-camp",
-      "name": "Highland Camp",
-      "name_si": "කඳුකර කඳවුර",
-      "location": "Knuckles Range",
-      "location_si": "නකල්ස් කඳුවැටිය",
+      "id": "wayu-festival",
+      "name": "WAYU Festival",
+      "name_si": "WAYU උළෙල",
+      "location": "Central Highlands",
+      "location_si": "මධ්‍යම කඳුකරය",
       "date": "",
-      "duration": "2 days",
-      "duration_si": "දින 2",
+      "duration": "",
+      "duration_si": "",
       "price": "",
       "seats": "",
-      "description": "Sample programme: guided walk and an overnight camp, subject to permits.",
-      "description_si": "නිදර්ශන වැඩසටහනක්: මඟපෙන්වන්නෙකු සමග ඇවිදීම සහ රාත්‍රී කඳවුර, අවසර මත.",
-      "image": "commons:Waterfall Knuckles Mountain Range.jpg",
-      "status": "Sample"
+      "description": "Our own music festival in the hills, planned for the future.",
+      "description_si": "කඳුකරයේ අපේම සංගීත උළෙලක්, ඉදිරි සැලසුමකි.",
+      "image": "commons:Gregory lake - Nuwara Eliya.jpg",
+      "status": "Coming soon"
     }
   ],
-  "design": 4,
+  "design": 5,
   "home": {
-    "featured": "walapane,nuwara-eliya,ella,knuckles,kandy,horton,adams-peak,sigiriya",
-    "badge": "Dream • Explore • Discover",
-    "badge_si": "සිහින • ගවේෂණය • සොයාගැනීම",
-    "destTitle": "Discover Amazing Places",
-    "destTitle_si": "අසිරිමත් තැන් සොයන්න",
-    "destBlue": "Across Sri Lanka",
-    "destBlue_si": "ශ්‍රී ලංකාව පුරා",
-    "destText": "From misty mountains to hidden waterfalls and beautiful coastlines, discover your next adventure with WAYU.",
-    "destText_si": "මීදුම් කඳු, සැඟවුණු දිය ඇලි සහ මනරම් වෙරළ තීර දක්වා, ඔබේ ඊළඟ ගමන WAYU සමග සොයන්න.",
+    "featured": "walapane,kurundu-oya,nuwara-eliya,ramboda,knuckles,kandy,horton,victoria-dam",
+    "badge": "Walapane • Central Highlands",
+    "badge_si": "වලපනේ • මධ්‍යම කඳුකරය",
+    "destTitle": "Discover Walapane &",
+    "destTitle_si": "වලපනේ සහ",
+    "destBlue": "the Central Highlands",
+    "destBlue_si": "මධ්‍යම කඳුකරය",
+    "destText": "We start from home: Walapane, its surroundings and the Central Province. The rest of Sri Lanka follows step by step.",
+    "destText_si": "අපි පටන් ගන්නේ වලපනේ, ඒ අවට සහ මධ්‍යම පළාතෙන්. ශ්‍රී ලංකාවේ අනිත් පළාත් පියවරෙන් පියවර.",
     "expTitle": "Explore Our Special",
     "expTitle_si": "අපගේ විශේෂ",
     "expBlue": "Travel Experiences",
@@ -1147,7 +1147,7 @@
     "newsText": "Start your journey today and discover new horizons with WAYU.",
     "newsText_si": "අදම ගමන අරඹා WAYU සමග නව ක්ෂිතිජ සොයන්න.",
     "birds": "on",
-    "birdsEverySeconds": "20"
+    "birdsEverySeconds": "60"
   },
   "features": [
     {
@@ -1193,5 +1193,99 @@
         "title_si": "වගකිවයුතු ගමන් සැලසුම්"
       }
     ]
-  }
+  },
+  "wellness": {
+    "title": "Wellness & Spiritual Journeys",
+    "title_si": "සුවතාව සහ අධ්‍යාත්මික චාරිකා",
+    "text": "For busy and tired minds: quiet mornings, mindful walks and sacred places. This programme is being prepared.",
+    "text_si": "කාර්යබහුල, විඩාපත් මනසට: නිහඬ උදෑසන, සිහියෙන් ඇවිදීම සහ පූජනීය තැන්. මෙම වැඩසටහන සූදානම් වෙමින් පවතී.",
+    "image": "commons:Kotmale Maha Seya.jpg"
+  },
+  "impact": {
+    "title": "Our Impact",
+    "title_si": "අපේ දායකත්වය",
+    "text": "We plan to give back to the places we visit. These are our aims; we will show each project here once it is done.",
+    "text_si": "අප යන තැන් වලට යමක් ආපසු දීමට සැලසුම් කරමු. මේවා අපේ අරමුණු; නිම කළ ව්‍යාපෘති මෙහි පෙන්වනු ඇත.",
+    "items": [
+      {
+        "title": "Better access",
+        "title_si": "පහසු ප්‍රවේශය",
+        "text": "Trail clearing, direction and safety signs, with permission.",
+        "text_si": "අවසර ඇතිව මංපෙත් සුද්ද කිරීම, දිශා සහ ආරක්ෂක පුවරු."
+      },
+      {
+        "title": "Clean places",
+        "title_si": "පිරිසිදු තැන්",
+        "text": "Clean-up days and waste bins.",
+        "text_si": "ශ්‍රමදාන සහ කසළ බඳුන්."
+      },
+      {
+        "title": "Local people",
+        "title_si": "ගමේ අය",
+        "text": "Work with local guides, hosts and food makers.",
+        "text_si": "ප්‍රාදේශීය මාර්ගෝපදේශකයන්, නවාතැන් සහ ආහාර සපයන්නන් සමග වැඩ කිරීම."
+      }
+    ]
+  },
+  "adventure": {
+    "title": "Adventure",
+    "title_si": "වික්‍රම",
+    "text": "Hiking and camping around Walapane and the central highlands.",
+    "text_si": "වලපනේ සහ මධ්‍යම කඳුකරයේ කඳු නැගීම සහ කඳවුරු.",
+    "items": [
+      {
+        "title": "Hiking & Trekking",
+        "title_si": "කඳු නැගීම",
+        "text": "Ridges, tea land and waterfall trails, matched to your fitness.",
+        "text_si": "ඔබේ හැකියාවට ගැළපෙන කඳු වැටි, තේ වතු සහ දිය ඇලි මංපෙත්.",
+        "image": "commons:Hortain plains ,Sri Lanka.jpg"
+      },
+      {
+        "title": "Camping",
+        "title_si": "කඳවුරු",
+        "text": "Nights under hill country skies, on permitted sites.",
+        "text_si": "අවසර ලත් තැන්වල කඳුකර අහස යට රාත්‍රි.",
+        "image": "commons:Knuckles mountain range - Sri Lanka.jpg"
+      }
+    ]
+  },
+  "equipment": {
+    "title": "Camping Equipment",
+    "title_si": "කඳවුරු උපකරණ",
+    "text": "Equipment coming soon.",
+    "text_si": "උපකරණ ඉක්මනින්."
+  },
+  "about": {
+    "title": "About WAYU",
+    "title_si": "WAYU ගැන",
+    "text": "WAYU is a travel, adventure, wellness and experience brand starting from Walapane. We aim to serve local and foreign travellers, and to grow to cover all of Sri Lanka.",
+    "text_si": "WAYU යනු වලපනේ සිට ඇරඹෙන සංචාරක, වික්‍රම, සුවතා සහ අත්දැකීම් වෙළඳ නාමයකි. දේශීය හා විදේශීය සංචාරකයන්ට සේවා සපයමින් මුළු ශ්‍රී ලංකාවම ආවරණය කිරීම අපේ අරමුණයි.",
+    "stages": [
+      {
+        "title": "Now: explore and share",
+        "title_si": "දැන්: ගවේෂණය",
+        "text": "Surveying places around Walapane and sharing videos, reels and posts.",
+        "text_si": "වලපනේ අවට තැන් සොයා බැලීම සහ වීඩියෝ, reels, posts බෙදා ගැනීම."
+      },
+      {
+        "title": "Next: tours and camps",
+        "title_si": "මීළඟ: චාරිකා සහ කඳවුරු",
+        "text": "Organised hikes, tours and camping events.",
+        "text_si": "සංවිධානාත්මක කඳු නැගීම්, චාරිකා සහ කඳවුරු."
+      },
+      {
+        "title": "Later: wellness and festival",
+        "title_si": "පසුව: සුවතාව සහ උළෙල",
+        "text": "Wellness and spiritual journeys, and the WAYU Festival.",
+        "text_si": "සුවතා සහ අධ්‍යාත්මික චාරිකා, සහ WAYU උළෙල."
+      },
+      {
+        "title": "Ahead: all of Sri Lanka",
+        "title_si": "අනාගතය: මුළු ලංකාව",
+        "text": "Province by province, with local service partners.",
+        "text_si": "ප්‍රාදේශීය සේවා හවුල්කරුවන් සමග පළාතෙන් පළාතට."
+      }
+    ]
+  },
+  "reels": []
 }
