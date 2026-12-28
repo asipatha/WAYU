@@ -1,11 +1,11 @@
 {
   "seo": {
-    "title": "WAYU | Walapane & Central Province Travel, Sri Lanka",
-    "description": "Discover Walapane and Sri Lanka's Central Province with WAYU: waterfalls, tea country, mountain villages, hiking and camping."
+    "title": "WAYU | Explore Beyond Limits — Travel & Adventure in Sri Lanka",
+    "description": "Discover Sri Lanka with WAYU: hill country destinations, waterfalls, camping, hiking, cultural journeys and trip planning."
   },
   "brand": {
     "name": "WAYU",
-    "tagline": "Explore. Dream. Discover.",
+    "tagline": "Explore Beyond Limits.",
     "about": "We bring you closer to the misty mountains, waterfalls and villages of Sri Lanka's hill country.",
     "logo": "uploads/1798397861130.webp",
     "about_si": "ශ්‍රී ලංකාවේ කඳුකරයේ මීදුම් කඳු, දිය ඇලි සහ ගම්මාන වෙත අපි ඔබව සමීප කරනවා."
@@ -18,50 +18,27 @@
     "bookingEndpoint": ""
   },
   "social": {
-    "facebook": "",
+    "facebook": "https://www.facebook.com/share/1ANWcoPLjn/",
     "instagram": "",
-    "twitter": "",
-    "youtube": ""
+    "youtube": "",
+    "tiktok": ""
   },
   "hero": {
-    "eyebrow": "EXPLORE SRI LANKA",
-    "line1": "Discover Nature.",
-    "line2": "Find Your Escape.",
-    "text": "Breathtaking places, unforgettable experiences, crafted just for you.",
-    "button": "Explore Now",
-    "image": "commons:Knuckles mountain range - Sri Lanka.jpg",
-    "eyebrow_si": "ශ්‍රී ලංකාව දකින්න",
-    "line1_si": "සොබාදහම සොයා යන්න.",
-    "line2_si": "ඔබේ නිවහල් තැන.",
-    "text_si": "ඔබ වෙනුවෙන්ම සකස් කළ, අමතක නොවන අත්දැකීම් සහ මනරම් තැන්.",
-    "button_si": "ගවේෂණය කරන්න"
+    "line1": "Explore",
+    "line1_si": "ගවේෂණය කරන්න",
+    "line2": "Sri Lanka",
+    "line2_si": "ශ්‍රී ලංකාව",
+    "script": "One Journey at a Time.",
+    "script_si": "වරකට එක් ගමනක්.",
+    "text": "Discover breathtaking destinations, unforgettable adventures and authentic experiences across Sri Lanka with WAYU.",
+    "text_si": "WAYU සමග ශ්‍රී ලංකාව පුරා මනරම් ස්ථාන, අමතක නොවන වික්‍රම සහ සැබෑ අත්දැකීම් සොයාගන්න.",
+    "button": "Explore Destinations",
+    "button_si": "ස්ථාන බලන්න",
+    "button2": "Watch Video",
+    "button2_si": "වීඩියෝව බලන්න",
+    "image": "commons:Ella travel the hill country 45.jpg",
+    "video": "https://www.youtube.com/results?search_query=Sri+Lanka+travel+hill+country"
   },
-  "benefits": [
-    {
-      "title": "Handpicked Destinations",
-      "text": "Curated places you'll love.",
-      "title_si": "තෝරාගත් ස්ථාන",
-      "text_si": "ඔබ ආදරය කරන තැන්."
-    },
-    {
-      "title": "Best Price Guarantee",
-      "text": "Get the best deals always.",
-      "title_si": "හොඳම මිල සහතිකය",
-      "text_si": "හැමවිටම හොඳම දීමනා."
-    },
-    {
-      "title": "Safe & Trusted Travel",
-      "text": "Your safety is our priority.",
-      "title_si": "ආරක්ෂිත සහ විශ්වාසවන්ත",
-      "text_si": "ඔබේ ආරක්ෂාව අපේ ප්‍රමුඛතාවය."
-    },
-    {
-      "title": "24/7 Customer Support",
-      "text": "We're here for you anytime.",
-      "title_si": "පැය 24 සහාය",
-      "text_si": "ඕනෑම වේලාවක අපි ඉන්නවා."
-    }
-  ],
   "destinations": [
     {
       "id": "walapane",
@@ -86,7 +63,11 @@
       "why": "Village life among mountains\nBase for Kurundu Oya",
       "why_si": "කඳු මැද ගම්බද දිවිය\nකුරුඳු ඔය බැලීමට පහසු තැන",
       "fact": "Walapane was a division of the old Kandyan Kingdom.",
-      "fact_si": "වලපනේ පැරණි උඩරට රාජධානියේ පාලන කොට්ඨාසයකි."
+      "fact_si": "වලපනේ පැරණි උඩරට රාජධානියේ පාලන කොට්ඨාසයකි.",
+      "district": "Nuwara Eliya",
+      "district_si": "නුවරඑළිය",
+      "province": "Central",
+      "province_si": "මධ්‍යම"
     },
     {
       "id": "kurundu-oya",
@@ -111,7 +92,11 @@
       "why": "A 189 m two-tier fall\nFar from crowds",
       "why_si": "මීටර් 189 දෙපියවර ඇල්ල\nසෙනඟ අඩුයි",
       "fact": "It is also known as Maturata Ella.",
-      "fact_si": "මෙය මතුරට ඇල්ල ලෙසද හැඳින්වේ."
+      "fact_si": "මෙය මතුරට ඇල්ල ලෙසද හැඳින්වේ.",
+      "district": "Nuwara Eliya",
+      "district_si": "නුවරඑළිය",
+      "province": "Central",
+      "province_si": "මධ්‍යම"
     },
     {
       "id": "nuwara-eliya",
@@ -136,7 +121,11 @@
       "why": "Tea estates all around\nMild climate all year",
       "why_si": "වටේටම තේ වතු\nවසර පුරා සිසිල් දේශගුණය",
       "fact": "The town sits about 1,900 m above sea level.",
-      "fact_si": "නගරය මුහුදු මට්ටමින් මීටර් 1,900ක් පමණ උසයි."
+      "fact_si": "නගරය මුහුදු මට්ටමින් මීටර් 1,900ක් පමණ උසයි.",
+      "district": "Nuwara Eliya",
+      "district_si": "නුවරඑළිය",
+      "province": "Central",
+      "province_si": "මධ්‍යම"
     },
     {
       "id": "knuckles",
@@ -161,7 +150,11 @@
       "why": "Forest hiking trails\nRemote villages",
       "why_si": "වන මංපෙත්\nදුර බැහැර ගම්මාන",
       "fact": "The range is named for peaks that look like a clenched fist.",
-      "fact_si": "මිට මොළවූ අතක පුරුක් මෙන් පෙනෙන නිසා මෙම නම ලැබිණි."
+      "fact_si": "මිට මොළවූ අතක පුරුක් මෙන් පෙනෙන නිසා මෙම නම ලැබිණි.",
+      "district": "Kandy, Matale",
+      "district_si": "මහනුවර, මාතලේ",
+      "province": "Central",
+      "province_si": "මධ්‍යම"
     },
     {
       "id": "horton",
@@ -186,7 +179,11 @@
       "why": "World's End viewpoint\nBaker's Falls",
       "why_si": "ලෝකාන්ත දසුන\nබේකර්ස් ඇල්ල",
       "fact": "Morning mist often hides the view from World's End by late morning.",
-      "fact_si": "පෙරවරු වන විට මීදුම නිසා ලෝකාන්ත දසුන බොහෝවිට වැසේ."
+      "fact_si": "පෙරවරු වන විට මීදුම නිසා ලෝකාන්ත දසුන බොහෝවිට වැසේ.",
+      "district": "Nuwara Eliya",
+      "district_si": "නුවරඑළිය",
+      "province": "Central",
+      "province_si": "මධ්‍යම"
     },
     {
       "id": "kandy",
@@ -211,7 +208,11 @@
       "why": "Temple of the Tooth\nKandy lake walk",
       "why_si": "දළදා මාළිගාව\nනුවර වැව රවුම",
       "fact": "Kandy was the last royal capital of Sri Lanka.",
-      "fact_si": "මහනුවර ලංකාවේ අවසන් රාජධානියයි."
+      "fact_si": "මහනුවර ලංකාවේ අවසන් රාජධානියයි.",
+      "district": "Kandy",
+      "district_si": "මහනුවර",
+      "province": "Central",
+      "province_si": "මධ්‍යම"
     },
     {
       "id": "gregory-lake",
@@ -236,7 +237,11 @@
       "why": "Boat rides and pony rides\nEvening walks",
       "why_si": "බෝට්ටු සහ අශ්ව සවාරි\nසවස ඇවිදීම",
       "fact": "It was built in 1873 under Governor Sir William Gregory.",
-      "fact_si": "එය 1873 දී ආණ්ඩුකාර විලියම් ග්‍රෙගරි කාලයේ ඉදිවිය."
+      "fact_si": "එය 1873 දී ආණ්ඩුකාර විලියම් ග්‍රෙගරි කාලයේ ඉදිවිය.",
+      "district": "Nuwara Eliya",
+      "district_si": "නුවරඑළිය",
+      "province": "Central",
+      "province_si": "මධ්‍යම"
     },
     {
       "id": "hakgala-garden",
@@ -261,7 +266,11 @@
       "why": "Colourful flower beds\nCool mountain setting",
       "why_si": "වර්ණවත් මල් පාත්ති\nසිසිල් කඳුකර පරිසරය",
       "fact": "It is the second largest botanical garden in Sri Lanka.",
-      "fact_si": "මෙය ලංකාවේ දෙවන විශාලතම උද්භිද උද්‍යානයයි."
+      "fact_si": "මෙය ලංකාවේ දෙවන විශාලතම උද්භිද උද්‍යානයයි.",
+      "district": "Nuwara Eliya",
+      "district_si": "නුවරඑළිය",
+      "province": "Central",
+      "province_si": "මධ්‍යම"
     },
     {
       "id": "seetha-amman",
@@ -286,7 +295,11 @@
       "why": "Ramayana heritage\nVivid temple art",
       "why_si": "රාමායණ උරුමය\nවර්ණවත් කෝවිල් කලාව",
       "fact": "Legend says Ravana held Sita captive near this spot.",
-      "fact_si": "රාවණා සීතාව රඳවා තැබුවේ මේ අසල බව පුරාවෘත්තයේ කියැවේ."
+      "fact_si": "රාවණා සීතාව රඳවා තැබුවේ මේ අසල බව පුරාවෘත්තයේ කියැවේ.",
+      "district": "Nuwara Eliya",
+      "district_si": "නුවරඑළිය",
+      "province": "Central",
+      "province_si": "මධ්‍යම"
     },
     {
       "id": "ramboda",
@@ -311,7 +324,11 @@
       "why": "Easy stop on the way\nPass views",
       "why_si": "ගමන අතරතුර පහසු නැවතුමක්\nකපොලු දසුන්",
       "fact": "It is fed by the Panna Oya.",
-      "fact_si": "එය පෝෂණය වන්නේ පන්නා ඔයෙනි."
+      "fact_si": "එය පෝෂණය වන්නේ පන්නා ඔයෙනි.",
+      "district": "Nuwara Eliya",
+      "district_si": "නුවරඑළිය",
+      "province": "Central",
+      "province_si": "මධ්‍යම"
     },
     {
       "id": "devon-falls",
@@ -336,7 +353,11 @@
       "why": "97 m of falling water\nRoadside viewpoint",
       "why_si": "මීටර් 97ක දිය ඇල්ල\nපාර අසල නැරඹුම් තැන",
       "fact": "It is named after a pioneer English coffee planter.",
-      "fact_si": "මුල් කාලයේ ඉංග්‍රීසි කෝපි වගාකරුවකුගේ නමින් නම් කර ඇත."
+      "fact_si": "මුල් කාලයේ ඉංග්‍රීසි කෝපි වගාකරුවකුගේ නමින් නම් කර ඇත.",
+      "district": "Nuwara Eliya",
+      "district_si": "නුවරඑළිය",
+      "province": "Central",
+      "province_si": "මධ්‍යම"
     },
     {
       "id": "st-clairs",
@@ -361,7 +382,11 @@
       "why": "One of the widest falls\nGreat photo stop",
       "why_si": "පුළුල්ම ඇල්ලවලින් එකක්\nඡායාරූප ගැනීමට හොඳයි",
       "fact": "It is often called the Little Niagara of Sri Lanka.",
-      "fact_si": "එය ලංකාවේ කුඩා නයගරා ලෙස හැඳින්වේ."
+      "fact_si": "එය ලංකාවේ කුඩා නයගරා ලෙස හැඳින්වේ.",
+      "district": "Nuwara Eliya",
+      "district_si": "නුවරඑළිය",
+      "province": "Central",
+      "province_si": "මධ්‍යම"
     },
     {
       "id": "lovers-leap",
@@ -386,7 +411,11 @@
       "why": "30 m cascade\nPeaceful tea walk",
       "why_si": "මීටර් 30ක ඇල්ල\nතේ වතු මැද ඇවිදීම",
       "fact": "Its name comes from a tale of two lovers.",
-      "fact_si": "පෙම්වතුන් දෙදෙනකුගේ කතාවකින් නම ලැබී ඇත."
+      "fact_si": "පෙම්වතුන් දෙදෙනකුගේ කතාවකින් නම ලැබී ඇත.",
+      "district": "Nuwara Eliya",
+      "district_si": "නුවරඑළිය",
+      "province": "Central",
+      "province_si": "මධ්‍යම"
     },
     {
       "id": "bomburu-ella",
@@ -411,7 +440,11 @@
       "why": "Several cascades together\nForest walk",
       "why_si": "ඇලි කිහිපයක් එකට\nවනය මැද ඇවිදීම",
       "fact": "It is also known as Perawella Falls.",
-      "fact_si": "එය පේරවැල්ල ඇල්ල ලෙසද හැඳින්වේ."
+      "fact_si": "එය පේරවැල්ල ඇල්ල ලෙසද හැඳින්වේ.",
+      "district": "Nuwara Eliya",
+      "district_si": "නුවරඑළිය",
+      "province": "Central",
+      "province_si": "මධ්‍යම"
     },
     {
       "id": "victoria-dam",
@@ -436,7 +469,11 @@
       "why": "Sri Lanka's tallest dam\nReservoir views",
       "why_si": "ලංකාවේ උසම වේල්ල\nජලාශ දසුන්",
       "fact": "The dam stands 122 m high.",
-      "fact_si": "වේල්ල මීටර් 122ක් උසයි."
+      "fact_si": "වේල්ල මීටර් 122ක් උසයි.",
+      "district": "Kandy",
+      "district_si": "මහනුවර",
+      "province": "Central",
+      "province_si": "මධ්‍යම"
     },
     {
       "id": "randenigala",
@@ -461,7 +498,11 @@
       "why": "Forest and water scenery\nWildlife along the way",
       "why_si": "වනය සහ ජලය එකට\nමග දිගට වන සතුන්",
       "fact": "Its water also drives a power station.",
-      "fact_si": "මෙහි ජලයෙන් විදුලිය නිපදවේ."
+      "fact_si": "මෙහි ජලයෙන් විදුලිය නිපදවේ.",
+      "district": "",
+      "district_si": "",
+      "province": "Central",
+      "province_si": "මධ්‍යම"
     },
     {
       "id": "kotmale",
@@ -486,7 +527,11 @@
       "why": "Wide reservoir views\nPlace of worship",
       "why_si": "පුළුල් ජලාශ දසුන්\nවන්දනා ස්ථානයක්",
       "fact": "It is considered one of the largest stupas in the country.",
-      "fact_si": "එය රටේ විශාලතම සෑයන්ගෙන් එකක් ලෙස සැලකේ."
+      "fact_si": "එය රටේ විශාලතම සෑයන්ගෙන් එකක් ලෙස සැලකේ.",
+      "district": "Nuwara Eliya",
+      "district_si": "නුවරඑළිය",
+      "province": "Central",
+      "province_si": "මධ්‍යම"
     },
     {
       "id": "pidurutalagala",
@@ -511,7 +556,11 @@
       "why": "Highest point in the island\nRare montane forest",
       "why_si": "දිවයිනේ උසම තැන\nදුර්ලභ කඳුකර වනය",
       "fact": "It is also called Mount Pedro.",
-      "fact_si": "මෙය පේද්‍රු කන්ද ලෙසද හැඳින්වේ."
+      "fact_si": "මෙය පේද්‍රු කන්ද ලෙසද හැඳින්වේ.",
+      "district": "Nuwara Eliya",
+      "district_si": "නුවරඑළිය",
+      "province": "Central",
+      "province_si": "මධ්‍යම"
     },
     {
       "id": "ambewela",
@@ -536,7 +585,11 @@
       "why": "Fresh milk products\nCountryside children enjoy",
       "why_si": "නැවුම් කිරි නිෂ්පාදන\nදරුවන් කැමති පරිසරයක්",
       "fact": "A small wind farm with 12 turbines stands at Ambewela.",
-      "fact_si": "අඹේවෙල ටර්බයින 12ක කුඩා සුළං බලාගාරයක් ඇත."
+      "fact_si": "අඹේවෙල ටර්බයින 12ක කුඩා සුළං බලාගාරයක් ඇත.",
+      "district": "Nuwara Eliya",
+      "district_si": "නුවරඑළිය",
+      "province": "Central",
+      "province_si": "මධ්‍යම"
     },
     {
       "id": "upper-kotmale",
@@ -561,7 +614,11 @@
       "why": "Easy sightseeing\nNear two famous falls",
       "why_si": "පහසුවෙන් නැරඹිය හැකියි\nප්‍රසිද්ධ ඇලි දෙකක් අසලයි",
       "fact": "It generates hydroelectric power from Kotmale Oya.",
-      "fact_si": "කොත්මලේ ඔයෙන් ජල විදුලිය නිපදවයි."
+      "fact_si": "කොත්මලේ ඔයෙන් ජල විදුලිය නිපදවයි.",
+      "district": "Nuwara Eliya",
+      "district_si": "නුවරඑළිය",
+      "province": "Central",
+      "province_si": "මධ්‍යම"
     },
     {
       "id": "victoria-park",
@@ -586,7 +643,11 @@
       "why": "Relaxed town walk\nGood for children",
       "why_si": "සැහැල්ලු ඇවිදීමක්\nදරුවන්ට හොඳයි",
       "fact": "It was named in 1897 for Queen Victoria's Diamond Jubilee.",
-      "fact_si": "වික්ටෝරියා රැජිනගේ දියමන්ති ජුබිලිය වෙනුවෙන් 1897 දී නම් කරන ලදී."
+      "fact_si": "වික්ටෝරියා රැජිනගේ දියමන්ති ජුබිලිය වෙනුවෙන් 1897 දී නම් කරන ලදී.",
+      "district": "Nuwara Eliya",
+      "district_si": "නුවරඑළිය",
+      "province": "Central",
+      "province_si": "මධ්‍යම"
     },
     {
       "id": "hakgala-mountain",
@@ -611,7 +672,98 @@
       "why": "Dramatic mountain views\nRich biodiversity",
       "why_si": "අලංකාර කඳු දසුන්\nජෛව විවිධත්වය",
       "fact": "The name is often linked to the jaw-like shape of the rock.",
-      "fact_si": "ගල් පර්වතයේ හකුවක වැනි හැඩය නිසා මෙම නම ලැබුණු බව කියැවේ."
+      "fact_si": "ගල් පර්වතයේ හකුවක වැනි හැඩය නිසා මෙම නම ලැබුණු බව කියැවේ.",
+      "district": "Nuwara Eliya",
+      "district_si": "නුවරඑළිය",
+      "province": "Central",
+      "province_si": "මධ්‍යම"
+    },
+    {
+      "id": "ella",
+      "name": "Ella",
+      "name_si": "ඇල්ල",
+      "tagline": "Hills, trails and trains",
+      "tagline_si": "කඳු, මංපෙත් සහ දුම්රිය",
+      "image": "commons:Nine Arches Bridge in Ella.jpg",
+      "price": "",
+      "rating": "",
+      "categories": "Nature,Adventure,Honeymoon",
+      "description": "A hill country village known for its viewpoints, walking trails and the Nine Arch Bridge.",
+      "description_si": "නැරඹුම් තැන්, ඇවිදින මංපෙත් සහ ආරුක්කු නවයේ පාලම නිසා ප්‍රසිද්ධ කඳුකර ගම්මානයකි.",
+      "howToGet": "By train or road from Kandy or Nuwara Eliya.",
+      "howToGet_si": "මහනුවර හෝ නුවරඑළියේ සිට දුම්රියෙන් හෝ පාරෙන්.",
+      "bestTime": "Mornings usually give the clearest views.",
+      "bestTime_si": "උදේ කාලයේ දසුන් සාමාන්‍යයෙන් වඩා පැහැදිලියි.",
+      "lat": 6.8667,
+      "lng": 81.0466,
+      "tags": "green hills, viewpoints, railway",
+      "tags_si": "හරිත කඳු, නැරඹුම් තැන්, දුම්රිය",
+      "why": "Nine Arch Bridge\nHikes to nearby viewpoints",
+      "why_si": "ආරුක්කු නවයේ පාලම\nඅවට නැරඹුම් තැන්වලට කඳු නැගීම",
+      "fact": "The Nine Arch Bridge was built in the colonial era.",
+      "fact_si": "ආරුක්කු නවයේ පාලම යටත් විජිත යුගයේ ඉදිකරන ලදී.",
+      "district": "Badulla",
+      "district_si": "බදුල්ල",
+      "province": "Uva",
+      "province_si": "ඌව"
+    },
+    {
+      "id": "sigiriya",
+      "name": "Sigiriya",
+      "name_si": "සීගිරිය",
+      "tagline": "The ancient Lion Rock",
+      "tagline_si": "පැරණි සිංහගිරිය",
+      "image": "commons:Sigiriya Fortress, Sri Lanka.jpg",
+      "price": "",
+      "rating": "",
+      "categories": "Culture,Family",
+      "description": "A rock fortress and ancient city in Matale District, listed as a UNESCO World Heritage Site.",
+      "description_si": "මාතලේ දිස්ත්‍රික්කයේ පිහිටි, යුනෙස්කෝ ලෝක උරුමයක් වන ගල් බලකොටුව සහ පැරණි නගරයකි.",
+      "howToGet": "By road from Kandy through Matale and Dambulla.",
+      "howToGet_si": "මහනුවර සිට මාතලේ සහ දඹුල්ල හරහා පාරෙන්.",
+      "bestTime": "Start early to avoid the midday heat.",
+      "bestTime_si": "මධ්‍යාහ්න රස්නය මඟහරින්න උදෙන්ම පටන් ගන්න.",
+      "lat": 7.957,
+      "lng": 80.76,
+      "tags": "ancient city, rock fortress, heritage",
+      "tags_si": "පැරණි නගරය, ගල් බලකොටුව, උරුමය",
+      "why": "Climb to the summit ruins\nSee the old water gardens",
+      "why_si": "මුදුනේ නටබුන් බලන්න\nපැරණි ජල උද්‍යාන නරඹන්න",
+      "fact": "Sigiriya is often called the Lion Rock.",
+      "fact_si": "සීගිරිය සිංහගිරිය ලෙසද හැඳින්වේ.",
+      "district": "Matale",
+      "district_si": "මාතලේ",
+      "province": "Central",
+      "province_si": "මධ්‍යම"
+    },
+    {
+      "id": "adams-peak",
+      "name": "Adam's Peak",
+      "name_si": "ශ්‍රී පාදය",
+      "tagline": "The sacred mountain",
+      "tagline_si": "පූජනීය කන්ද",
+      "image": "commons:Sri Pada.JPG",
+      "price": "",
+      "rating": "",
+      "categories": "Culture,Adventure",
+      "description": "A 2,243 m sacred mountain climbed by pilgrims of several faiths.",
+      "description_si": "ආගම් කිහිපයක බැතිමතුන් තරණය කරන මීටර් 2,243ක් උස පූජනීය කන්දකි.",
+      "howToGet": "By road to Nallathanniya (Dalhousie), then on foot.",
+      "howToGet_si": "නල්ලතන්නිය දක්වා පාරෙන්, ඉන්පසු පයින්.",
+      "bestTime": "The pilgrimage season runs from December to May.",
+      "bestTime_si": "වන්දනා වාරය දෙසැම්බර් සිට මැයි දක්වා.",
+      "lat": 6.8096,
+      "lng": 80.4994,
+      "tags": "pilgrimage, sunrise, mountain",
+      "tags_si": "වන්දනාව, හිරු උදාව, කන්ද",
+      "why": "Sunrise from the summit\nA night climb with pilgrims",
+      "why_si": "මුදුනෙන් හිරු උදාව\nවන්දනාකරුවන් සමග රාත්‍රී නැගීම",
+      "fact": "The summit footprint is revered by more than one faith.",
+      "fact_si": "මුදුනේ පාද සටහනට ආගම් කිහිපයක් ගරු කරති.",
+      "district": "Ratnapura",
+      "district_si": "රත්නපුර",
+      "province": "Sabaragamuwa",
+      "province_si": "සබරගමුව"
     }
   ],
   "stories": {
@@ -644,61 +796,6 @@
     "text_si": "කඳුරටෙන් සංචාරක උපදෙස්, ස්ථාන විස්තර සහ කතා.",
     "button_si": "කතා කියවන්න"
   },
-  "promo": {
-    "eyebrow": "SPECIAL OFFER",
-    "line1": "Your Next Adventure",
-    "line2": "Starts Here",
-    "text": "Tailored packages. Flexible bookings.\nMemories that last a lifetime.",
-    "button": "Discover Packages",
-    "image": "commons:Hortain plains ,Sri Lanka.jpg",
-    "packages": [
-      {
-        "name": "Walapane Village Weekend",
-        "details": "2 days: village walk, tea country and viewpoints.",
-        "name_si": "වලපනේ ගම්මාන සති අන්තය",
-        "details_si": "දින 2: ගමේ ඇවිදීම, තේ වතු සහ නැරඹුම් ස්ථාන."
-      },
-      {
-        "name": "Waterfall Trail",
-        "details": "1 day: Kurundu Oya and Ramboda Falls.",
-        "name_si": "දිය ඇලි චාරිකාව",
-        "details_si": "දින 1: කුරුඳු ඔය සහ රම්බොඩ ඇලි."
-      },
-      {
-        "name": "Knuckles Camping Escape",
-        "details": "2 days: guided forest hike and overnight camp.",
-        "name_si": "නකල්ස් කඳවුරු ගමන",
-        "details_si": "දින 2: මාර්ගෝපදේශක සහිත වන චාරිකාව සහ රාත්‍රී කඳවුර."
-      }
-    ],
-    "eyebrow_si": "විශේෂ දීමනා",
-    "line1_si": "ඔබේ ඊළඟ ගමන",
-    "line2_si": "මෙතැනින් අරඹන්න",
-    "text_si": "ඔබට ගැළපෙන පැකේජ. නම්‍යශීලී වෙන්කිරීම්.\nජීවිත කාලයටම මතකයන්.",
-    "button_si": "පැකේජ බලන්න"
-  },
-  "stats": [
-    {
-      "value": "189m",
-      "label": "Kurundu Oya Falls",
-      "label_si": "කුරුඳු ඔය ඇල්ල"
-    },
-    {
-      "value": "22",
-      "label": "Destinations",
-      "label_si": "ස්ථාන"
-    },
-    {
-      "value": "2,000m+",
-      "label": "Highland Trails",
-      "label_si": "කඳුකර මංපෙත්"
-    },
-    {
-      "value": "24/7",
-      "label": "Support",
-      "label_si": "සහාය"
-    }
-  ],
   "gallery": [
     {
       "image": "commons:WalapaneSrilanka-December2013-01.JPG",
@@ -909,5 +1006,192 @@
     "routesTitle_si": "පූජනීය මාවත්",
     "ctaTitle": "Start your journey",
     "ctaTitle_si": "ඔබේ ගමන අරඹන්න"
+  },
+  "experiences": [
+    {
+      "id": "adventure",
+      "name": "Adventure Trips",
+      "name_si": "වික්‍රමාන්විත ගමන්",
+      "text": "Waterfalls, ridges and active days in the hills.",
+      "text_si": "දිය ඇලි, කඳු වැටි සහ ක්‍රියාශීලී දිනයන්.",
+      "image": "commons:Ramboda water falls.jpg",
+      "price": "",
+      "places": "knuckles,ramboda,ella,kurundu-oya",
+      "link": ""
+    },
+    {
+      "id": "camping",
+      "name": "Camping Experiences",
+      "name_si": "කඳවුරු අත්දැකීම්",
+      "text": "Nights outdoors under hill country skies.",
+      "text_si": "කඳුකර අහස යට රාත්‍රියක්.",
+      "image": "commons:Knuckles mountain range - Sri Lanka.jpg",
+      "price": "",
+      "places": "knuckles",
+      "link": ""
+    },
+    {
+      "id": "hiking",
+      "name": "Hiking & Trekking",
+      "name_si": "කඳු නැගීම",
+      "text": "Trails through tea land, grassland and forest.",
+      "text_si": "තේ වතු, තෘණ බිම් සහ වනාන්තර හරහා මංපෙත්.",
+      "image": "commons:Hortain plains ,Sri Lanka.jpg",
+      "price": "",
+      "places": "knuckles,horton,ella,adams-peak",
+      "link": ""
+    },
+    {
+      "id": "nature",
+      "name": "Nature Exploration",
+      "name_si": "සොබාදහම ගවේෂණය",
+      "text": "Forests, gardens, lakes and cool mountain air.",
+      "text_si": "වනාන්තර, උද්‍යාන, වැව් සහ සිසිල් කඳු සුළං.",
+      "image": "commons:Bomburu ella falls.jpg",
+      "price": "",
+      "places": "walapane,nuwara-eliya,hakgala-garden,horton",
+      "link": ""
+    },
+    {
+      "id": "culture",
+      "name": "Cultural Journeys",
+      "name_si": "සංස්කෘතික චාරිකා",
+      "text": "Old cities, temples and village life.",
+      "text_si": "පැරණි නගර, විහාර සහ ගම්මාන දිවිය.",
+      "image": "commons:SL Kandy asv2020-01 img34 Sacred Tooth Temple.jpg",
+      "price": "",
+      "places": "kandy,sigiriya,walapane",
+      "link": ""
+    },
+    {
+      "id": "pilgrimage",
+      "name": "Pilgrimage Tours",
+      "name_si": "වන්දනා චාරිකා",
+      "text": "Unhurried visits to sacred places.",
+      "text_si": "පූජනීය ස්ථාන වෙත සන්සුන් චාරිකා.",
+      "image": "commons:Mahiyangana Stupa.jpg",
+      "price": "",
+      "places": "adams-peak,kandy,seetha-amman,kotmale",
+      "link": ""
+    }
+  ],
+  "events": [
+    {
+      "id": "sample-village",
+      "name": "Village Weekend",
+      "name_si": "ගම්මාන සති අන්තය",
+      "location": "Walapane",
+      "location_si": "වලපනේ",
+      "date": "",
+      "duration": "2 days",
+      "duration_si": "දින 2",
+      "price": "",
+      "seats": "",
+      "description": "Sample programme: village walk, tea country and viewpoints.",
+      "description_si": "නිදර්ශන වැඩසටහනක්: ගමේ ඇවිදීම, තේ වතු සහ නැරඹුම් ස්ථාන.",
+      "image": "commons:WalapaneSrilanka-December2013-01.JPG",
+      "status": "Sample"
+    },
+    {
+      "id": "sample-falls",
+      "name": "Waterfall Trail",
+      "name_si": "දිය ඇලි චාරිකාව",
+      "location": "Walapane & Ramboda",
+      "location_si": "වලපනේ සහ රම්බොඩ",
+      "date": "",
+      "duration": "1 day",
+      "duration_si": "දින 1",
+      "price": "",
+      "seats": "",
+      "description": "Sample programme: Kurundu Oya and Ramboda Falls.",
+      "description_si": "නිදර්ශන වැඩසටහනක්: කුරුඳු ඔය සහ රම්බොඩ ඇල්ල.",
+      "image": "commons:Kurrundie Falls - panoramio.jpg",
+      "status": "Sample"
+    },
+    {
+      "id": "sample-camp",
+      "name": "Highland Camp",
+      "name_si": "කඳුකර කඳවුර",
+      "location": "Knuckles Range",
+      "location_si": "නකල්ස් කඳුවැටිය",
+      "date": "",
+      "duration": "2 days",
+      "duration_si": "දින 2",
+      "price": "",
+      "seats": "",
+      "description": "Sample programme: guided walk and an overnight camp, subject to permits.",
+      "description_si": "නිදර්ශන වැඩසටහනක්: මඟපෙන්වන්නෙකු සමග ඇවිදීම සහ රාත්‍රී කඳවුර, අවසර මත.",
+      "image": "commons:Waterfall Knuckles Mountain Range.jpg",
+      "status": "Sample"
+    }
+  ],
+  "design": 4,
+  "home": {
+    "featured": "walapane,nuwara-eliya,ella,knuckles,kandy,horton,adams-peak,sigiriya",
+    "badge": "Dream • Explore • Discover",
+    "badge_si": "සිහින • ගවේෂණය • සොයාගැනීම",
+    "destTitle": "Discover Amazing Places",
+    "destTitle_si": "අසිරිමත් තැන් සොයන්න",
+    "destBlue": "Across Sri Lanka",
+    "destBlue_si": "ශ්‍රී ලංකාව පුරා",
+    "destText": "From misty mountains to hidden waterfalls and beautiful coastlines, discover your next adventure with WAYU.",
+    "destText_si": "මීදුම් කඳු, සැඟවුණු දිය ඇලි සහ මනරම් වෙරළ තීර දක්වා, ඔබේ ඊළඟ ගමන WAYU සමග සොයන්න.",
+    "expTitle": "Explore Our Special",
+    "expTitle_si": "අපගේ විශේෂ",
+    "expBlue": "Travel Experiences",
+    "expBlue_si": "සංචාරක අත්දැකීම්",
+    "expText": "Choose the kind of journey that suits you, then ask us for dates and a price.",
+    "expText_si": "ඔබට ගැළපෙන ගමන තෝරා, දින සහ මිල අපෙන් විමසන්න.",
+    "newsTitle": "Ready to Explore Sri Lanka?",
+    "newsTitle_si": "ශ්‍රී ලංකාව ගවේෂණයට සූදානම්ද?",
+    "newsText": "Start your journey today and discover new horizons with WAYU.",
+    "newsText_si": "අදම ගමන අරඹා WAYU සමග නව ක්ෂිතිජ සොයන්න.",
+    "birds": "on",
+    "birdsEverySeconds": "30"
+  },
+  "features": [
+    {
+      "title": "Amazing Destinations",
+      "title_si": "අසිරිමත් ස්ථාන"
+    },
+    {
+      "title": "Safe & Responsible Travel",
+      "title_si": "ආරක්ෂිත, වගකිවයුතු සංචාර"
+    },
+    {
+      "title": "Local Travel Experiences",
+      "title_si": "ප්‍රාදේශීය අත්දැකීම්"
+    },
+    {
+      "title": "Unforgettable Adventures",
+      "title_si": "අමතක නොවන වික්‍රම"
+    }
+  ],
+  "partner": {
+    "eyebrow": "Why choose WAYU",
+    "eyebrow_si": "WAYU තෝරාගන්නේ ඇයි",
+    "title": "Your Perfect Travel Partner",
+    "title_si": "ඔබේ හොඳම සංචාරක සහකරු",
+    "text": "WAYU connects travellers with beautiful destinations, authentic local experiences and unforgettable adventures.",
+    "text_si": "WAYU සංචාරකයන් මනරම් ස්ථාන, සැබෑ ප්‍රාදේශීය අත්දැකීම් සහ අමතක නොවන වික්‍රම සමග සම්බන්ධ කරයි.",
+    "image": "commons:Breathtaking scenery of Sri lanka.jpg",
+    "features": [
+      {
+        "title": "Unique Travel Experiences",
+        "title_si": "සුවිශේෂී සංචාරක අත්දැකීම්"
+      },
+      {
+        "title": "Local Destination Discovery",
+        "title_si": "ප්‍රාදේශීය තැන් සොයාගැනීම"
+      },
+      {
+        "title": "Adventure Opportunities",
+        "title_si": "වික්‍රමාන්විත අවස්ථා"
+      },
+      {
+        "title": "Responsible Travel Planning",
+        "title_si": "වගකිවයුතු ගමන් සැලසුම්"
+      }
+    ]
   }
 }
